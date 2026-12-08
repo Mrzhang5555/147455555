@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121214">
+
+    <!-- 主工作区主屏幕显示 -->
+    <FrameLayout
+        android:id="@+id/main_stage_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="原子工作台主区域 (点对点硬件渲染)"
+            android:textColor="#888888"
+            android:textSize="20sp" />
+    </FrameLayout>
+
+    <!-- 侧边原子工作台小窗口 (支持手势、实时硬件渲染、等比映射) -->
+    <com.atomic.workbench.AtomicTextureViewport
+        android:id="@+id/side_viewport"
+        android:layout_width="200dp"
+        android:layout_height="350dp"
+        android:layout_gravity="end|center_vertical"
+        android:layout_marginEnd="16dp"
+        android:elevation="8dp" />
+
+</FrameLayout>
